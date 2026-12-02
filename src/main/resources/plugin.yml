@@ -1,0 +1,35 @@
+name: CivMocks
+version: '${version}'
+main: dev.rosegold.civmocks.CivMocks
+api-version: '26.1.2'
+commands:
+  cti:
+    description: Toggle reinforcement inspection.
+    aliases: [ctinfo, info]
+  ctr:
+    description: Reinforce existing blocks.
+  ctf:
+    description: Reinforce blocks as you place them.
+    aliases: [reinforce, fortify]
+  cta:
+    description: Configure reinforcement for a block type.
+    aliases: [advfort]
+  cto:
+    description: Leave reinforcement and inspection modes.
+  ctb:
+    description: Toggle reinforcement bypass.
+    aliases: [bypass]
+  ctclear:
+    description: Clear reinforcement state for a fixture region.
+    permission: civmocks.citadel.clear
+  elevator:
+    description: Set your lodestone elevator controls.
+  g:
+    description: Join or send a message to a group channel.
+    aliases: [gc, groupc, groupchat, gchat]
+  local:
+    description: Leave group chat.
+    aliases: [localchat, exit]
+permissions:
+  civmocks.citadel.clear:
+    default: op
